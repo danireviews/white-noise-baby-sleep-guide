@@ -1,0 +1,14 @@
+{
+  "name": "white-noise-baby-sleep-guide",
+  "version": "1.0.0",
+  "description": "LullTone 2027 zero-iframe static SEO guide and interactive spec matcher for non-looping white noise machines.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
